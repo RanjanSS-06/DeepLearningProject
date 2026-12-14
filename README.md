@@ -19,3 +19,7 @@ Run the app with: streamlit run app.py
 ## Disclaimer
 
 For educational purposes only. This is not a medical diagnosis.
+
+## Live App
+
+[Open the Diabetes Prediction App](https://gsrlnncnuhabpqdtwyd6g2.streamlit.app/)
